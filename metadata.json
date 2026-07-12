@@ -1,0 +1,6 @@
+{
+  "name": "FoodFast Lushi",
+  "description": "Plateforme moderne de commande et de livraison de nourriture à Lubumbashi, RDC (Deliveroo Congolais), incluant les portails Client, Restaurant, Livreur et Super-Admin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
